@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-label="WinPrivacy • Privacy assessment — Application processing, permission extraction and risk scoring">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0A0E27"/><stop offset=".58" stop-color="#17133D"/><stop offset="1" stop-color="#25164F"/></linearGradient>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5B36A6"/><stop offset="1" stop-color="#171F4B"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00F0FF" stop-opacity=".15"/><stop offset="1" stop-color="#00F0FF" stop-opacity=".85"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7180B8" stroke-opacity=".10" stroke-width="1"/></pattern>
+</defs>
+<rect width="720" height="400" rx="24" fill="url(#bg)"/>
+<rect width="720" height="400" rx="24" fill="url(#grid)"/>
+<circle cx="560" cy="130" r="125" fill="#5B36A6" opacity=".20" filter="url(#soft)"/>
+<circle cx="160" cy="310" r="110" fill="#00F0FF" opacity=".07" filter="url(#soft)"/>
+<path d="M28 70H692M28 342H692" stroke="#8792C2" stroke-opacity=".14"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="38" y="42" fill="#00F0FF" font-size="11" font-weight="700" letter-spacing="3">WINPRIVACY • PRIVACY ASSESSMENT</text>
+ <text x="38" y="66" fill="#AAB2D5" font-size="12" letter-spacing=".4">Application processing, permission extraction and risk scoring</text>
+</g>
+
+<g transform="translate(56 108)">
+ <rect width="145" height="205" rx="15" fill="#101A3B" stroke="#53619A" filter="url(#shadow)"/>
+ <rect x="18" y="15" width="109" height="174" rx="10" fill="#0B1430" stroke="#7280B5"/>
+ <rect x="29" y="29" width="87" height="16" rx="4" fill="#202B55"/>
+ <circle cx="39" cy="37" r="3" fill="#65E6C4"/><path d="M49 37h54" stroke="#AAB2D5" stroke-width="2"/>
+ <g transform="translate(30 58)">
+  <rect y="0" width="85" height="17" rx="4" fill="#172448" stroke="#52618B" stroke-opacity=".55"/><rect x="8" y="5" width="8" height="7" rx="2" fill="#00F0FF"/><path d="M24 9h43" stroke="#AAB2D5" stroke-width="2.5" stroke-linecap="round"/><rect y="23" width="85" height="17" rx="4" fill="#172448" stroke="#52618B" stroke-opacity=".55"/><rect x="8" y="28" width="8" height="7" rx="2" fill="#5B36A6"/><path d="M24 32h30" stroke="#AAB2D5" stroke-width="2.5" stroke-linecap="round"/><rect y="46" width="85" height="17" rx="4" fill="#172448" stroke="#52618B" stroke-opacity=".55"/><rect x="8" y="51" width="8" height="7" rx="2" fill="#65E6C4"/><path d="M24 55h51" stroke="#AAB2D5" stroke-width="2.5" stroke-linecap="round"/><rect y="69" width="85" height="17" rx="4" fill="#172448" stroke="#52618B" stroke-opacity=".55"/><rect x="8" y="74" width="8" height="7" rx="2" fill="#00F0FF"/><path d="M24 78h36" stroke="#AAB2D5" stroke-width="2.5" stroke-linecap="round"/><rect y="92" width="85" height="17" rx="4" fill="#172448" stroke="#52618B" stroke-opacity=".55"/><rect x="8" y="97" width="8" height="7" rx="2" fill="#5B36A6"/><path d="M24 101h46" stroke="#AAB2D5" stroke-width="2.5" stroke-linecap="round"/>
+ </g>
+ <circle cx="72" cy="178" r="3" fill="#00F0FF"/>
+</g>
+<g transform="translate(250 117)">
+ <g>
+  <rect width="112" height="62" rx="10" fill="#111B3B" stroke="#53619A"/>
+  <path d="M17 20h28v25H17zM23 14h16v6H23z" fill="none" stroke="#00F0FF" stroke-width="1.7"/>
+  <text x="58" y="27" fill="#F4F6FF" font-size="9" font-weight="700">APP</text><text x="58" y="40" fill="#AAB2D5" font-size="8">Package</text>
+ </g>
+ <path d="M112 31h33" stroke="#00F0FF" stroke-width="2"/><path d="M139 25l7 6-7 6" stroke="#00F0FF" stroke-width="2" fill="none"/>
+ <g transform="translate(147 0)">
+  <rect width="112" height="62" rx="10" fill="#111B3B" stroke="#9D7BE8"/>
+  <path d="M18 17h25v29H18zM23 24h15M23 31h15M23 38h10" stroke="#B99BFF" stroke-width="1.7" fill="none"/>
+  <text x="56" y="27" fill="#F4F6FF" font-size="9" font-weight="700">EXTRACT</text><text x="56" y="40" fill="#AAB2D5" font-size="8">Permissions</text>
+ </g>
+ <path d="M259 31h33" stroke="#00F0FF" stroke-width="2"/><path d="M286 25l7 6-7 6" stroke="#00F0FF" stroke-width="2" fill="none"/>
+ <g transform="translate(294 0)">
+  <rect width="112" height="62" rx="10" fill="#111B3B" stroke="#65E6C4"/>
+  <circle cx="31" cy="31" r="16" fill="none" stroke="#65E6C4" stroke-width="4" stroke-dasharray="72 30" transform="rotate(-90 31 31)"/>
+  <text x="57" y="27" fill="#F4F6FF" font-size="9" font-weight="700">ASSESS</text><text x="57" y="40" fill="#AAB2D5" font-size="8">Risk scoring</text>
+ </g>
+ <g transform="translate(40 105)">
+  <rect width="365" height="68" rx="11" fill="#111B3B" stroke="#53619A"/>
+  <text x="18" y="24" fill="#F4F6FF" font-size="11" font-weight="700">TEAM PROJECT • APPLICATION ANALYSIS</text>
+  <text x="18" y="44" fill="#00F0FF" font-size="17" font-weight="700">1,135</text><text x="68" y="43" fill="#AAB2D5" font-size="9">applications analyzed by the team</text>
+  <path d="M18 55h329" stroke="#53619A" stroke-width="2"/><path d="M18 55h225" stroke="#00F0FF" stroke-width="2"/>
+ </g>
+</g>
+
+<g fill="#00F0FF" opacity=".8"><circle cx="674" cy="38" r="3"/><circle cx="660" cy="38" r="3" opacity=".45"/><circle cx="646" cy="38" r="3" opacity=".2"/></g>
+<path d="M38 365h46" stroke="#00F0FF" stroke-width="2.5" stroke-linecap="round"/>
+<text x="96" y="369" fill="#8490B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="2">CYBERSECURITY PORTFOLIO</text>
+</svg>

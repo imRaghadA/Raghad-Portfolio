@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-label="Velociraptor • Endpoint visibility — A practical server-and-client investigation lab">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0A0E27"/><stop offset=".58" stop-color="#17133D"/><stop offset="1" stop-color="#25164F"/></linearGradient>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5B36A6"/><stop offset="1" stop-color="#171F4B"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00F0FF" stop-opacity=".15"/><stop offset="1" stop-color="#00F0FF" stop-opacity=".85"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7180B8" stroke-opacity=".10" stroke-width="1"/></pattern>
+</defs>
+<rect width="720" height="400" rx="24" fill="url(#bg)"/>
+<rect width="720" height="400" rx="24" fill="url(#grid)"/>
+<circle cx="560" cy="130" r="125" fill="#5B36A6" opacity=".20" filter="url(#soft)"/>
+<circle cx="160" cy="310" r="110" fill="#00F0FF" opacity=".07" filter="url(#soft)"/>
+<path d="M28 70H692M28 342H692" stroke="#8792C2" stroke-opacity=".14"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="38" y="42" fill="#00F0FF" font-size="11" font-weight="700" letter-spacing="3">VELOCIRAPTOR • ENDPOINT VISIBILITY</text>
+ <text x="38" y="66" fill="#AAB2D5" font-size="12" letter-spacing=".4">A practical server-and-client investigation lab</text>
+</g>
+
+<g transform="translate(65 113)">
+ <rect width="174" height="190" rx="14" fill="#101A3B" stroke="#53619A" filter="url(#shadow)"/>
+ <rect x="20" y="18" width="134" height="48" rx="8" fill="#1C2851" stroke="#00F0FF"/>
+ <g transform="translate(34 29)" fill="none" stroke="#00F0FF" stroke-width="2"><rect width="24" height="25" rx="3"/><path d="M5 7h14M5 13h14M5 19h9"/></g>
+ <text x="69" y="38" fill="#F4F6FF" font-size="10" font-weight="700">SERVER</text><text x="69" y="51" fill="#AAB2D5" font-size="8">Velociraptor</text>
+ <path d="M87 66V93M48 93H126M48 93V112M126 93V112" stroke="#00F0FF" stroke-width="2" fill="none"/>
+ <g transform="translate(17 112)">
+  <rect width="64" height="55" rx="7" fill="#1A254A" stroke="#9D7BE8"/>
+  <rect x="10" y="9" width="44" height="28" rx="3" fill="#0B1430" stroke="#AAB2D5"/>
+  <path d="M22 44h20" stroke="#AAB2D5" stroke-width="2"/>
+  <text x="32" y="52" fill="#DCE4FF" font-size="7" text-anchor="middle">LINUX 01</text>
+ </g>
+ <g transform="translate(93 112)">
+  <rect width="64" height="55" rx="7" fill="#1A254A" stroke="#9D7BE8"/>
+  <rect x="10" y="9" width="44" height="28" rx="3" fill="#0B1430" stroke="#AAB2D5"/>
+  <path d="M22 44h20" stroke="#AAB2D5" stroke-width="2"/>
+  <text x="32" y="52" fill="#DCE4FF" font-size="7" text-anchor="middle">LINUX 02</text>
+ </g>
+</g>
+<g transform="translate(310 116)">
+ <text x="0" y="4" fill="#F4F6FF" font-size="12" font-weight="700">ENDPOINT VISIBILITY</text>
+ <g transform="translate(0 25)">
+  <rect width="300" height="52" rx="10" fill="#111B3B" stroke="#53619A"/>
+  <circle cx="27" cy="26" r="13" fill="#26335E"/><path d="M20 26h14M27 19v14" stroke="#00F0FF" stroke-width="2"/>
+  <text x="52" y="23" fill="#F4F6FF" font-size="11" font-weight="700">Centralized collection</text><text x="52" y="38" fill="#AAB2D5" font-size="9">Server-to-client lab topology</text>
+  <path d="M150 52v14" stroke="#00F0FF" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <rect y="66" width="300" height="52" rx="10" fill="#111B3B" stroke="#53619A"/>
+  <circle cx="27" cy="92" r="13" fill="#26335E"/><path d="M20 92l5 5 10-12" stroke="#65E6C4" stroke-width="2" fill="none"/>
+  <text x="52" y="89" fill="#F4F6FF" font-size="11" font-weight="700">Artifact-based investigation</text><text x="52" y="104" fill="#AAB2D5" font-size="9">Practical endpoint visibility lab</text>
+ </g>
+ <g transform="translate(0 164)"><rect width="300" height="28" rx="7" fill="#202B55"/><text x="150" y="18" fill="#DCE4FF" font-size="9" text-anchor="middle">Velociraptor 0.74.1 • VirtualBox • Kali Linux</text></g>
+</g>
+
+<g fill="#00F0FF" opacity=".8"><circle cx="674" cy="38" r="3"/><circle cx="660" cy="38" r="3" opacity=".45"/><circle cx="646" cy="38" r="3" opacity=".2"/></g>
+<path d="M38 365h46" stroke="#00F0FF" stroke-width="2.5" stroke-linecap="round"/>
+<text x="96" y="369" fill="#8490B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="2">CYBERSECURITY PORTFOLIO</text>
+</svg>

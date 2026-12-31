@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-label="Security in layers — Curiosity • Analysis • Resilience">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0A0E27"/><stop offset=".58" stop-color="#17133D"/><stop offset="1" stop-color="#25164F"/></linearGradient>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5B36A6"/><stop offset="1" stop-color="#171F4B"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00F0FF" stop-opacity=".15"/><stop offset="1" stop-color="#00F0FF" stop-opacity=".85"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="5"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7180B8" stroke-opacity=".10" stroke-width="1"/></pattern>
+</defs>
+<rect width="720" height="400" rx="24" fill="url(#bg)"/>
+<rect width="720" height="400" rx="24" fill="url(#grid)"/>
+<circle cx="560" cy="130" r="125" fill="#5B36A6" opacity=".20" filter="url(#soft)"/>
+<circle cx="160" cy="310" r="110" fill="#00F0FF" opacity=".07" filter="url(#soft)"/>
+<path d="M28 70H692M28 342H692" stroke="#8792C2" stroke-opacity=".14"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="38" y="42" fill="#00F0FF" font-size="11" font-weight="700" letter-spacing="3">SECURITY IN LAYERS</text>
+ <text x="38" y="66" fill="#AAB2D5" font-size="12" letter-spacing=".4">Curiosity • Analysis • Resilience</text>
+</g>
+
+<g transform="translate(360 205)" filter="url(#shadow)">
+ <circle r="116" fill="none" stroke="#6573A8" stroke-opacity=".28" stroke-width="1.2" stroke-dasharray="3 8"/>
+ <circle r="91" fill="none" stroke="#00F0FF" stroke-opacity=".35" stroke-width="1.5"/>
+ <circle r="69" fill="url(#glow)" stroke="#7E68C5" stroke-width="1.5"/>
+ <path d="M-38 -8L0 -38L38 -8V28L0 48L-38 28Z" fill="#0C1735" stroke="#00F0FF" stroke-width="2"/>
+ <path d="M0 -22L20 -7V12C20 27 8 36 0 40C-8 36 -20 27 -20 12V-7Z" fill="none" stroke="#DDFBFF" stroke-width="2"/>
+ <path d="M-9 9L-2 16L12 0" fill="none" stroke="#00F0FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <g stroke="#00F0FF" stroke-opacity=".55" stroke-width="1.5"><path d="M-92 -48L-148 -86M92 -48L148 -86M-96 48L-154 86M96 48L154 86"/></g>
+ <g fill="#111936" stroke="#00F0FF" stroke-width="1.5">
+  <circle cx="-148" cy="-86" r="24"/><circle cx="148" cy="-86" r="24"/><circle cx="-154" cy="86" r="24"/><circle cx="154" cy="86" r="24"/>
+ </g>
+ <g fill="#DDFBFF" font-family="Arial,sans-serif" font-size="9" text-anchor="middle" font-weight="700">
+  <text x="-148" y="-83">GRC</text><text x="148" y="-83">SOC</text><text x="-154" y="89">DFIR</text><text x="154" y="89">CODE</text>
+ </g>
+ <g fill="none" stroke="#00F0FF" stroke-opacity=".55"><path d="M-172 -122h34l13 13M172 -122h-34l-13 13M-178 122h40l13 -13M178 122h-40l-13 -13"/></g>
+</g>
+<g transform="translate(530 112)">
+ <rect width="132" height="46" rx="10" fill="#101A3B" stroke="#53619A"/>
+ <circle cx="18" cy="23" r="5" fill="#65E6C4"/><text x="32" y="20" fill="#F4F6FF" font-size="10" font-weight="700">SECURITY</text><text x="32" y="33" fill="#AAB2D5" font-size="9">MINDSET</text>
+</g>
+<g transform="translate(58 120)">
+ <rect width="138" height="54" rx="10" fill="#101A3B" stroke="#53619A"/>
+ <path d="M16 17h18v20H16zM20 12h10v5H20z" fill="none" stroke="#00F0FF" stroke-width="1.5"/>
+ <text x="45" y="23" fill="#F4F6FF" font-size="10" font-weight="700">ANALYZE</text><text x="45" y="37" fill="#AAB2D5" font-size="9">Understand risk</text>
+</g>
+
+<g fill="#00F0FF" opacity=".8"><circle cx="674" cy="38" r="3"/><circle cx="660" cy="38" r="3" opacity=".45"/><circle cx="646" cy="38" r="3" opacity=".2"/></g>
+<path d="M38 365h46" stroke="#00F0FF" stroke-width="2.5" stroke-linecap="round"/>
+<text x="96" y="369" fill="#8490B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="2">CYBERSECURITY PORTFOLIO</text>
+</svg>
