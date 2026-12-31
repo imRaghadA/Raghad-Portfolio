@@ -15,23 +15,23 @@ const CERT_GROUPS = [
   items: [
     {
       title: "Academic Excellence Certificate 2022",
-      image: ""
+      image: "assets/certificates/report2022.png"
     },
     {
       title: "Academic Excellence Certificate 2023",
-      image: ""
+      image: "assets/certificates/report2023.png"
     },
     {
       title: "Academic Excellence Certificate 2024",
-      image: ""
+      image: "assets/certificates/report2024.png"
     },
     {
       title: "Academic Excellence Certificate 2025",
-      image: ""
+      image: "assets/certificates/report2025.png"
     },
     {
       title: "Academic Excellence Certificate 2026",
-      image: ""
+      image: "assets/certificates/report2026.png"
     }
   ]
 },
